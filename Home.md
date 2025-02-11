@@ -1,1 +1,1 @@
-Capítol d'introducció
+Pàgina inicial
