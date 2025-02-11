@@ -1,1 +1,1 @@
-Welcome to the gdie wiki!
+Pàgina de proves.
